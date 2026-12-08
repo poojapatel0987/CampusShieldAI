@@ -1,0 +1,33 @@
+complaint_id,complaint,category,department,status,response
+INC-202610060001,My computer is not working,IT,Technical Support,Pending
+INC-202610060002,The computer lab WiFi is very slow,IT,Technical Support,Pending
+INC-202610060003,College website is not working,IT,Technical Support,Pending
+INC-202610060004,The classroom fan is broken,Infrastructure,Maintenance,Pending
+INC-202610060005,The classroom light is not working,Infrastructure,Maintenance,Pending
+INC-202610060006,There is water leakage in the classroom,Infrastructure,Maintenance,Pending
+INC-202610060007,My semester fee payment is not updated,Finance,Accounts,Pending
+INC-202610060008,I have a problem with my fee receipt,Finance,Accounts,Pending
+INC-202610060009,I have an issue with my exam result,Academic,Examination Cell,Pending
+INC-202610060010,I cannot download my admit card,Academic,Examination Cell,Pending
+INC-202610060011,I have a problem with my timetable,Academic,Examination Cell,Pending
+INC-202610060012,College bus is not available,Transport,Transport Office,Pending
+INC-202610060013,The college bus is arriving late,Transport,Transport Office,PendingINC-20261007000916,My computer lab WiFi is not working,IT,Technical Support,Pending
+INC-20261007001105,College bus is not available,IT,Technical Support,Pending
+INC-20261007001540,College bus is not available,Transport,Transport Office,Pending
+INC-20261007001650,My semester fee payment is not updated,Finance,Accounts,Pending
+INC-20261007001732,I have an issue with my exam result,Academic,Examination Cell,Pending
+INC-20261007213307,College bus is not working,IT,Technical Support,Under Review,Your complaint has been forwarded to the concerned team and is currently being reviewed.
+INC-20261007214718,College bus is not working,IT,Technical Support,Submitted
+INC-20261007214831,My semester fee payment is not updated,Finance,Accounts,Submitted
+INC-20261007221403,My computer is not working,IT,Technical Support,Submitted
+INC-20261007221502,Classroom fan is broken,Infrastructure,Maintenance,Submitted
+INC-20261007221609,My fee receipt has a problem,Finance,Accounts,Submitted
+INC-20261007221647,I cannot download my admit card,Academic,Examination Cell,Submitted
+INC-20261007221810,College bus is not available,Transport,Transport Office,Submitted
+INC-20261008055401,My computer is not working,IT,Technical Support,Submitted
+INC-20261008055512,I cannot download my admit card,Academic,Examination Cell,Under Review,Your complaint has been forwarded to the concerned department and is currently under review.
+INC-20261008060412,I cannot download my admit card,Academic,Examination Cell,Submitted
+INC-20261008060528,The college Wi-Fi is completely down,IT,Technical Support,Submitted
+INC-20261008062355,I cannot download my admit card,Academic,Examination Cell,Submitted
+INC-20261008092331,My computer is not working,IT,Technical Support,Submitted
+INC-20261015120133,my classroom fan is not working,Infrastructure,Maintenance,Submitted
